@@ -1,0 +1,1 @@
+Foi-me solicitado um Dashboard que pudesse ser possível visualizar  o tempo de esforço da equipe gasto em cada tipo atividade e participante para uma análise detalhada a ver quais as ações devem serem tomadas. Quais os pontos fracos e os pontos fortes e o que dá para melhorar.
